@@ -7,8 +7,7 @@ Designed to serve multiple businesses through shared infrastructure while mainta
 
 ## Project Demo
 
-[Watch Demo](VIDEO_LINK)
-
+[Watch Messenger AI Bot Demo](https://youtu.be/dpXm0UJcxOk)
 ## Key Features
 
 ### 1. Multi-Tenant Architecture
